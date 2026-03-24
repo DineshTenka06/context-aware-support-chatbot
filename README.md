@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Context-Aware Conversational Chatbot for Customer Support
 
 A comprehensive chatbot system that maintains multi-turn conversational context, recognizes user intents, and handles coherent dialogue for customer support.
@@ -454,3 +455,7 @@ This chatbot demonstrates professional-grade conversational AI with:
 - Complete state tracking
 
 Perfect for customer support, helpdesk automation, or conversational AI research.
+=======
+# context-aware-support-chatbot
+“Stateful Python customer support chatbot with multi-turn context, intent + entity extraction, documented flow design, demo scenarios, and full tests.”
+>>>>>>> 7059988debc8763297217aa482e9a4197c2fdd45
